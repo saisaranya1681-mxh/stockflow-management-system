@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>StockFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <h2>StockFlow</h2>
+    <ul>
+        <li onclick="showSection('dashboard')">Dashboard</li>
+        <li onclick="showSection('products')">Products</li>
+        <li onclick="showSection('suppliers')">Suppliers</li>
+        <li onclick="showSection('customers')">Customers</li>
+        <li onclick="showSection('sales')">Sales</li>
+    </ul>
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+<!-- DASHBOARD -->
+<div id="dashboard">
+    <h1>Dashboard</h1>
+    <p>Total Products: <span id="totalProducts"></span></p>
+</div>
+
+<!-- PRODUCTS -->
+<div id="products" style="display:none;">
+    <h2>Products</h2>
+
+    <input id="name" placeholder="Name">
+    <input id="category" placeholder="Category">
+    <input id="price" placeholder="Price">
+    <input id="quantity" placeholder="Quantity">
+
+    <button onclick="addProduct()">Add</button>
+
+    <table id="productTable"></table>
+</div>
+
+<!-- SUPPLIERS -->
+<div id="suppliers" style="display:none;">
+    <h2>Suppliers</h2>
+
+    <input id="sname" placeholder="Name">
+    <input id="contact" placeholder="Contact">
+    <input id="city" placeholder="City">
+
+    <button onclick="addSupplier()">Add</button>
+
+    <table id="supplierTable"></table>
+</div>
+
+<!-- CUSTOMERS -->
+<div id="customers" style="display:none;">
+    <h2>Customers</h2>
+
+    <input id="cname" placeholder="Name">
+    <input id="ccontact" placeholder="Contact">
+
+    <button onclick="addCustomer()">Add</button>
+
+    <table id="customerTable"></table>
+</div>
+
+<!-- SALES -->
+<div id="sales" style="display:none;">
+    <h2>Sales</h2>
+
+    <input id="productSale" placeholder="Product">
+    <input id="qtySale" placeholder="Quantity">
+
+    <button onclick="addSale()">Add</button>
+
+    <table id="salesTable"></table>
+</div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
